@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Game Tracker 🎮</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <script src="https://www.gstatic.com/firebasejs/9.6.11/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.11/firebase-firestore-compat.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎮 Game Tracker</h1>
+
+    <form id="game-form">
+      <input type="text" id="game-name" placeholder="Nombre del juego" required />
+      <input type="number" id="game-hours" placeholder="Horas jugadas" min="0" required />
+
+      <select id="game-status">
+        <option value="jugando">Jugando</option>
+        <option value="terminado">Terminado</option>
+        <option value="abandonado">Abandonado</option>
+      </select>
+
+      <button type="submit">Guardar</button>
+    </form>
+
+    <ul id="game-list"></ul>
+
+    <p class="info">Datos guardados en Firebase Firestore</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

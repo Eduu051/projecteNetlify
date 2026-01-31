@@ -1,0 +1,64 @@
+body {
+  background: #0f172a;
+  font-family: system-ui, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: white;
+}
+
+.container {
+  background: #020617;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  width: 100%;
+  max-width: 480px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+form {
+  display: grid;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+input, select, button {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  border: none;
+}
+
+button {
+  background: #22c55e;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.game {
+  background: #020617;
+  border: 1px solid #1e293b;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  margin-bottom: 0.5rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.game.jugando { border-left: 4px solid #3b82f6; }
+.game.terminado { border-left: 4px solid #22c55e; }
+.game.abandonado { border-left: 4px solid #ef4444; }
+
+.info {
+  text-align: center;
+  font-size: 0.75rem;
+  opacity: 0.6;
+}
